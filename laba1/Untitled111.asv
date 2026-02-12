@@ -1,0 +1,5 @@
+f = 860;
+t=0 : 2/20 :2;
+y= sin(10*pi*t+pi/2);
+%sound(y,44800);
+y_simplified = cos(10*pit);
